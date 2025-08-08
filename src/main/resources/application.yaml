@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: library
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: root
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+server:
+  error:
+    include-message: always
+
+logging:
+  level:
+    org.springframework.security: DEBUG
+
